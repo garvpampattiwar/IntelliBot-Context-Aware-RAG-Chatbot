@@ -1,0 +1,34 @@
+# Core Framework & LLM (pinned to verified environment versions)
+langchain==1.7.1
+langchain-core==1.9.6
+langchain-community==0.4.2
+langchain-text-splitters==1.2.0
+langchain-openai==1.8.11
+langchain-huggingface==1.3.0
+openai==3.76.1
+
+# Embeddings & Vector Database
+sentence-transformers==6.3.0
+chromadb==1.5.9
+numpy==2.3.3
+scikit-learn==1.7.2
+
+# Document Parsing
+PyMuPDF==2.3
+
+# UI Framework & Visualization
+streamlit==1.55.0
+plotly==7.0.0
+pandas==2.3.2
+
+# Configuration & Utilities
+python-dotenv==1.2.2
+pydantic==2.14.4
+requests==2.34.2
+
+# Evaluation
+ragas==0.4.4
+datasets==5.2.0
+
+# Testing
+pytest==9.1.1
